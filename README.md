@@ -1,6 +1,6 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0f2027,100:2c5364&text=Gautham%20Balaji&fontColor=ffffff&fontSize=58&fontAlignY=36&desc=Full-Stack%20Engineer%2C%20Backend%20Systems%2C%20Agentic%20AI&descAlignY=58&descSize=20&animation=fadeIn&section=header" alt="Gautham Balaji" width="100%"/>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1200&color=61DAFB&center=true&vCenter=true&width=700&height=45&lines=Building+multi-agent+AI+platforms;Backend+systems+that+scale;Explainable+ML+and+voice+agents;Shipping+production+software" alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1200&color=61DAFB&center=true&vCenter=true&width=700&height=45&lines=Building+multi-agent+AI+platforms;Backend+systems+that+scale;Explainable+ML+you+can+check;Shipping+production+software" alt="Typing animation"/>
 <br/>
 <a href="https://www.linkedin.com/in/gautham-balaji-18722228b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:gautham.balajis@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
@@ -28,7 +28,7 @@ open_to:    Interesting problems in AI infrastructure and backend engineering
 <table>
   <tr>
     <td align="center" width="25%"><h2>0.21 → 0.73</h2><b>Churn recall</b><br/><sub>ensemble model, Sundaram Finance</sub></td>
-    <td align="center" width="25%"><h2>10,000+</h2><b>Records modeled</b><br/><sub>end-to-end ML pipeline</sub></td>
+    <td align="center" width="25%"><h2>10,000</h2><b>Customers modeled</b><br/><sub>public churn dataset</sub></td>
     <td align="center" width="25%"><h2>30,000+</h2><b>Creators supported</b><br/><sub>CrftHQ automation</sub></td>
     <td align="center" width="25%"><h2>Multi-agent</h2><b>Production AI platform</b><br/><sub>AutoGen, RBAC, tracing</sub></td>
   </tr>
@@ -50,9 +50,8 @@ open_to:    Interesting problems in AI infrastructure and backend engineering
 </ul>
 <h3>Data Science Intern &nbsp;·&nbsp; Sundaram Finance <sub>&nbsp;May – Jul 2025</sub></h3>
 <ul>
-  <li>Built an end-to-end <b>churn prediction pipeline</b> on 10,000+ banking records.</li>
+  <li>Built an end-to-end <b>churn prediction pipeline</b> on a public dataset of 10,000 bank customers.</li>
   <li>Raised <b>recall from 0.21 to 0.73</b> with a stacked ensemble, explained with <b>SHAP</b>.</li>
-  <li>Deployed a <b>Streamlit app on Hugging Face Spaces</b> with CI/CD via GitHub Actions.</li>
 </ul>
 <br/>
 <h2 align="center">~/projects</h2>
@@ -60,26 +59,26 @@ open_to:    Interesting problems in AI infrastructure and backend engineering
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>♟️ Explainable AI Chess Engine</h3>
+      <h3>♟️ <a href="https://github.com/gautham-balaji/chess-bot">Explainable AI Chess Engine</a></h3>
       <p>A playable engine combining a <b>CNN evaluator</b>, classical heuristics and a <b>Ridge model trained on Stockfish</b> evaluations. Flask app with live analysis, top moves and <b>Integrated Gradients</b> explanations.</p>
       <sub><code>Python</code> <code>TensorFlow</code> <code>Scikit-Learn</code> <code>Flask</code></sub>
     </td>
     <td width="50%" valign="top">
-      <h3>🎙️ VERA: Real-Time Voice Agent</h3>
-      <p>A live voice agent on <b>Gemini Live + Twilio</b> with <b>dynamic multi-tool orchestration</b>, a <b>RAG</b> pipeline for grounded answers and structured conversation memory.</p>
-      <sub><code>Gemini Live</code> <code>Twilio</code> <code>RAG</code> <code>Tool Orchestration</code></sub>
+      <h3>🛰️ <a href="https://github.com/gautham-balaji/geocounterfactual">GeoCounterfactual</a></h3>
+      <p>Draws how a real valley could look with new dams or forests, using <b>LangGraph agents</b> and an <b>image model</b>. A <b>physics check</b> sends back pictures that break its rules.</p>
+      <sub><code>Python</code> <code>FastAPI</code> <code>LangGraph</code> <code>React</code></sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>⚖️ Legal NLP Knowledge Graph</h3>
-      <p>Extracts entities from judicial documents, builds <b>knowledge graphs</b> and finds similar cases with <b>hybrid semantic + graph retrieval</b>, explained via <b>SHAP and LIME</b>.</p>
-      <sub><code>Python</code> <code>spaCy</code> <code>BERT</code> <code>NetworkX</code> <code>Streamlit</code></sub>
+      <h3>⚖️ <a href="https://github.com/gautham-balaji/legal-nlp-with-knowledge-graphs">Legal NLP Knowledge Graph</a></h3>
+      <p>Links <b>50 real Supreme Court judgments</b> by the laws and cases they share, then finds the closest ones by wording, meaning and shared law. The best match is from the same area of law <b>64% of the time, against 20% by chance</b>.</p>
+      <sub><code>Python</code> <code>NetworkX</code> <code>Sentence embeddings</code> <code>Streamlit</code></sub>
     </td>
     <td width="50%" valign="top">
-      <h3>🎭 <a href="https://github.com/gautham-balaji/Emotion-Detection">Emotion Detection</a></h3>
-      <p>Real-time facial emotion recognition with a <b>CNN, OpenCV and Haar cascades</b>, served through a camera-enabled Flask web app.</p>
-      <sub><code>Python</code> <code>OpenCV</code> <code>Flask</code></sub>
+      <h3>🔀 RouteWise</h3>
+      <p>Picks one of <b>13 AI models</b> for each question, by accuracy and price. On familiar benchmark questions it scores <b>65.8% for $101, against GPT-5's 65.1% for $137</b>. Code coming soon.</p>
+      <sub><code>Python</code> <code>scikit-learn</code> <code>FastAPI</code></sub>
     </td>
   </tr>
 </table>
@@ -103,7 +102,7 @@ open_to:    Interesting problems in AI infrastructure and backend engineering
 <br/><br/>
  
 <b>Agentic AI</b><br/>
-<sub>Microsoft AutoGen &nbsp;·&nbsp; LangChain &nbsp;·&nbsp; RAG &nbsp;·&nbsp; LLM Agents &nbsp;·&nbsp; Tool Orchestration &nbsp;·&nbsp; Prompt Engineering &nbsp;·&nbsp; JWT &nbsp;·&nbsp; Hugging Face Spaces</sub>
+<sub>Microsoft AutoGen &nbsp;·&nbsp; LangChain &nbsp;·&nbsp; RAG &nbsp;·&nbsp; LLM Agents &nbsp;·&nbsp; Tool Orchestration &nbsp;·&nbsp; Prompt Engineering &nbsp;·&nbsp; JWT</sub>
  
 </div>
 <br/>
@@ -129,3 +128,4 @@ open_to:    Interesting problems in AI infrastructure and backend engineering
  
 <img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0f2027,100:2c5364&section=footer" alt="" width="100%"/>
 </div>
+ 
